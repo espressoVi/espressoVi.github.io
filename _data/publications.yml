@@ -5,16 +5,16 @@
   venue_full: "Conference on Neural Information Processing Systems"
   year: 2026
   status: published
-  pdf: "https://arxiv.org/pdf/2605.14738"
+  pdf: "https://openreview.net/pdf?id=jT0H1Gve0C"
   poster: "/assets/pdf/NeurIPS2026_TAPIOCA.pdf"
   priority: 150
   bibtex: |
-    @misc{sharma2026tapiocataskawarepruning,
+    @inproceedings{sharma2026tapioca,
       title={{TAPIOCA}: Why Task-Aware Pruning Improves {OOD} model Capability},
-      author={Krish Sharma and Omar Naim and Soumadeep Saha and Vinija Jain and Aman Chadha and Nicholas Asher},
-      year={2026},
+      author={Krish Sharma and Omar NAIM and Soumadeep Saha and Vinija Jain and Aman Chadha and Nicholas Asher},
       booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-      url={https://arxiv.org/abs/2605.14738}, 
+      year={2026},
+      url={https://openreview.net/forum?id=jT0H1Gve0C}
     }
 
 - title: "BODHI: Do LLMs Branch Out and Discover Heterogeneous Inferences?"
